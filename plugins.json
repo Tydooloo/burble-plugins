@@ -1,0 +1,10 @@
+[
+  {
+    "id": "focus-timer",
+    "name": "Focus timer",
+    "author": "Burble",
+    "description": "A study timer in your sidebar: 25 minutes on, 5 off. Each finished session can be written to a note.",
+    "repo": "Tydooloo/burble-focus-timer",
+    "icon": "timer"
+  }
+]
